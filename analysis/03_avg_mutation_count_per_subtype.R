@@ -18,3 +18,12 @@ avg_mutation_count <- mutation_count_per_patient |>
   summarize(avg_count = mean(mutation_count))
 
 avg_mutation_count
+
+#Q3 visualization
+ggplot(avg_mutation_count, aes(x = SUBTYPE, y = avg_count)) +
+  geom_bar(stat = "identity", fill = "rosybrown3") +
+  labs(title = "Average Mutation Count Per Patient Per Subtype",
+       x = "Subtype",
+       y = "Average Mutation Count") +
+  theme_bw() +
+  scale_y_continuous(expand = expansion(mult = c(0, 0.05)))
