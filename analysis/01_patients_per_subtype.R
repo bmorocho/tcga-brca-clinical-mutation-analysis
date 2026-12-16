@@ -10,3 +10,11 @@ patients_per_subtype <- mutations |>
   summarize(patients_per_subtype = n_distinct(PATIENT_ID))
 
 patients_per_subtype
+
+#Q1 visualization
+ggplot(patients_per_subtype,aes(x = SUBTYPE, y = patients_per_subtype)) +
+  geom_bar(stat = "identity", fill = "thistle") +
+  labs(title = "Patients Per Subtype",
+       x = "Subtype",
+       y = "Number of Patients") +
+  theme_light()
