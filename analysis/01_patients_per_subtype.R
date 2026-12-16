@@ -17,4 +17,5 @@ ggplot(patients_per_subtype,aes(x = SUBTYPE, y = patients_per_subtype)) +
   labs(title = "Patients Per Subtype",
        x = "Subtype",
        y = "Number of Patients") +
-  theme_light()
+  theme_light() +
+  scale_y_continuous(expand = expansion(mult = c(0, 0.05)))
