@@ -14,3 +14,14 @@ top_genes_per_subtype <- mutations |>
   arrange(SUBTYPE)
 
 top_genes_per_subtype
+
+#Q4 visualization
+ggplot(top_genes_per_subtype, aes(x = Hugo_Symbol, y = mutation_count)) +
+  geom_bar(stat = "identity", fill = "darkseagreen") +
+  labs(title = "Top 5 Genes Per Subtype",
+       x = "Gene",
+       y = "Mutation Count") +
+  theme_light() +
+  coord_flip() +
+  scale_y_continuous(expand = expansion(mult = c(0, 0.05))) +
+  facet_wrap(~ SUBTYPE, scales = "free_y")
