@@ -25,3 +25,12 @@ tp53_percentage <- combined_tp53_counts |>
   summarize(tp53_percentage = (tp53_patients/patients_per_subtype)*100)
 
 tp53_percentage
+
+#Q5 visualization
+ggplot(tp53_percentage, aes(x = SUBTYPE, y = tp53_percentage)) +
+  geom_bar(stat = "identity", fill = "tan2") +
+  labs(title = "TP53 Mutation Percentage Per Subtype",
+       x = "Subtype",
+       y = "Percentage of Patients") +
+  theme_bw() +
+  scale_y_continuous(expand = expansion(mult = c(0, 0.05)))
