@@ -40,6 +40,11 @@ tcga-brca-clinical-mutation-analysis/
     04_top_genes_per_subtype.R
     05_tp53_percentage_per_subtype.R
   images/
+    01_patients_per_subtype.png
+    02_patients_per_tumor_stage.png
+    03_avg_mutation_count.png
+    04_top_genes_per_subtype.png
+    05_tp53_percentage.png
 ```
 
 ---
