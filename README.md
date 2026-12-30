@@ -103,7 +103,7 @@ The mutation data was already cleaned in an earlier [SQL project](https://github
 
 **Result:** Basal had the highest TP53 mutation rate (90.1%), followed by Her2 (70.5%), LumB (36.0%), Normal (30.6%) and LumA (10.6%). Patients with no recorded subtype were at 3.9%. Percentages are out of all patients in each subtype, including those with no mutation data.
 
-![TP53 mutation percentage per subtype](05_images/tp53_percentage.png)
+![TP53 mutation percentage per subtype](images/05_tp53_percentage.png)
 
 ---
 
